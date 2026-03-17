@@ -1,12 +1,13 @@
 public class HelloApp {
     public static void main(String[] args){
+		Sample Code for HelloApp UC5:
 		StringBuilder nameBuilder = new StringBuilder();
-		for (int i = 0; i< args.length; i++) {
-			nameBuilder.append(args[i]);
-			if (i < args.length - 1){
+		for (String name : args){
+			if (!first) {
 				nameBuilder.append(",");
 			}
 			name= nameBuilder.toString();
+			first = false;
 		}
     }
 }
